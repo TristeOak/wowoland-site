@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://wowowkeiji.com/sitemap.xml
+Sitemap: https://yaoqixingtutech.com/sitemap.xml

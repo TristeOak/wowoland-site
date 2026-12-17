@@ -1,6 +1,6 @@
 // 公司与站点信息：改这里一处，全站生效。
 export const site = {
-  domain: 'wowowkeiji.com',
+  domain: 'yaoqixingtutech.com',
   email: 'postmaster@wowowkeiji.com',
   // 联系电话：上线前补。留空时全站不显示电话。
   phone: '',

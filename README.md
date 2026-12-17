@@ -1,6 +1,6 @@
 # wowoland-site
 
-山西曜启星图科技有限公司官网，线上地址 https://wowowkeiji.com 。
+山西曜启星图科技有限公司官网，线上地址 https://yaoqixingtutech.com 。wowowkeiji.com、yaoqixingtu.com、yaoqixingtu.cn、yaoqixingtutech.cn 为跳转站（见 `tools/make-redirect.mjs`）。
 
 纯静态站点，中英双语（中文在根目录，英文在 `/en/`），由 GitHub Pages 从 `main` 分支的 `docs/` 目录发布。
 
